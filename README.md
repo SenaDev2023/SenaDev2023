@@ -12,15 +12,13 @@ Builds software that survives time, scale, and misuse.
 ---
 
 ## Contributions
-
 | Project | Work | Status |
 |---|---|---|
-| OpenDDS | [#5351](https://github.com/OpenDDS/OpenDDS/pull/5351): final 8 CDR checks, completes UpdateManager for [#5232](https://github.com/OpenDDS/OpenDDS/issues/5232) | In review |
-| OpenDDS | [#5339](https://github.com/OpenDDS/OpenDDS/pull/5339): validate-before-push at 6 `pushImage` sites | Merged, ships in 3.35.0 |
+| OpenDDS | [#5378](https://github.com/OpenDDS/OpenDDS/pull/5378): CDR checks in multicast ReliableSession (NAK/NAKACK handling) for [#5232](https://github.com/OpenDDS/OpenDDS/issues/5232) | In review |
+| OpenDDS | [#5351](https://github.com/OpenDDS/OpenDDS/pull/5351): final 8 CDR checks, completes UpdateManager (18/18) | Merged |
+| OpenDDS | [#5339](https://github.com/OpenDDS/OpenDDS/pull/5339): validate-before-push at 6 pushImage sites | Merged, ships in 3.35.0 |
 | OpenDDS | [#5275](https://github.com/OpenDDS/OpenDDS/pull/5275): first 4 CDR checks in UpdateManager | Merged |
 | LibreOffice | [tdf#98856](https://gerrit.libreoffice.org/c/core/+/201201): VCL fix | Shipped in 26.8.0 |
-
----
 
 ## Stack
 
