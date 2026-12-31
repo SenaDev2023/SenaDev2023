@@ -4,7 +4,7 @@
 Builds software that survives time, scale, and misuse.
 
 **Now**
-- **[OpenDDS](https://github.com/OpenDDS/OpenDDS)** (C++): hardening message parsing in real-time DDS middleware used in defense and aerospace.
+- **[OpenDDS](https://github.com/OpenDDS/OpenDDS)** (C++): hardening message parsing in real-time DDS middleware used in defense and aerospace. Four PRs shipped in [3.35.0](https://github.com/OpenDDS/OpenDDS/releases/tag/v3.35.0).
 - **Day job**: SharePoint business apps at hubley (SPFx, TypeScript, React).
 
 **Background**: USMC/USAF
@@ -14,10 +14,10 @@ Builds software that survives time, scale, and misuse.
 ## Contributions
 | Project | Work | Status |
 |---|---|---|
-| OpenDDS | [#5378](https://github.com/OpenDDS/OpenDDS/pull/5378): CDR checks in multicast ReliableSession (NAK/NAKACK handling) for [#5232](https://github.com/OpenDDS/OpenDDS/issues/5232) | In review |
-| OpenDDS | [#5351](https://github.com/OpenDDS/OpenDDS/pull/5351): final 8 CDR checks, completes UpdateManager (18/18) | Merged |
-| OpenDDS | [#5339](https://github.com/OpenDDS/OpenDDS/pull/5339): validate-before-push at 6 pushImage sites | Merged, ships in 3.35.0 |
-| OpenDDS | [#5275](https://github.com/OpenDDS/OpenDDS/pull/5275): first 4 CDR checks in UpdateManager | Merged |
+| OpenDDS | [#5378](https://github.com/OpenDDS/OpenDDS/pull/5378): CDR checks in multicast ReliableSession (NAK/NAKACK handling) for [#5232](https://github.com/OpenDDS/OpenDDS/issues/5232) | Shipped in 3.35.0 |
+| OpenDDS | [#5351](https://github.com/OpenDDS/OpenDDS/pull/5351): final 8 CDR checks, completes UpdateManager (18/18) | Shipped in 3.35.0 |
+| OpenDDS | [#5339](https://github.com/OpenDDS/OpenDDS/pull/5339): validate-before-push at 6 pushImage sites | Shipped in 3.35.0 |
+| OpenDDS | [#5275](https://github.com/OpenDDS/OpenDDS/pull/5275): first 4 CDR checks in UpdateManager | Shipped in 3.35.0 |
 | LibreOffice | [tdf#98856](https://gerrit.libreoffice.org/c/core/+/201201): VCL fix | Shipped in 26.8.0 |
 
 ## Stack
@@ -44,4 +44,4 @@ Builds software that survives time, scale, and misuse.
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io
